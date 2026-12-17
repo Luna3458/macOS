@@ -1,7 +1,7 @@
 # macOS教程 -Clash Verge Rev
 
 🌐 官方网站：
-[Connectigo VPN 官网](https://kulianyun.xyz/)
+[Connectigo VPN 官网](https://connectigo.net/#/home)
 
 ## 第一步：下载
 
